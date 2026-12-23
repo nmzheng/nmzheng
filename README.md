@@ -1,7 +1,5 @@
 ## hey welcome to my github!
 
-i'm nicole, a sophomore at MIT studying artificial intelligence and business analytics. i like using technical tools to understand complicated systems and make them work better. right now i'm most into software development, machine learning, and data science!
-
 i'm nicole, a sophomore at MIT studying AI and business analytics. i like coding, mahjong, matcha, and getting the little details right!
 
 **what i'm working on**
