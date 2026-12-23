@@ -1,4 +1,4 @@
-# hello and welcome to my github!
+## hey welcome to my github!
 
 i'm nicole, a sophomore at MIT studying artificial intelligence & decision making and business analytics. i like using technical tools to understand complicated systems and make them work better. right now i'm most into software development, machine learning, and data science!
 
