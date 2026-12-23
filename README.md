@@ -3,7 +3,7 @@
 i'm nicole, a sophomore at MIT studying artificial intelligence & decision making and business analytics. i like using technical tools to understand complicated systems and make them work better. right now i'm most into software development, machine learning, and data science!
 
 ### what i'm working on
-- **[Octopi](https://octopi.mit.edu)**: a course tracker that keeps all your MIT assignments in one place. i mostly work on the frontend (and nitpick the design)!
+- **[Octopi](https://octopi.mit.edu)**: a course tracker that keeps all your MIT assignments in one place
 - **[F1 Telemetry Forecasting](https://github.com/nmzheng/f1-analyzer)**: predicts a driver's next 2 seconds from the last 10 seconds of race data
 - **MIT Informatics Tournament**: i'm director of internal events for MIT's programming contest for high schoolers
 - **teaching**: i'm a TA for multivariable calculus, and for an algorithms class this january
