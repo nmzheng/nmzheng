@@ -9,7 +9,7 @@ i'm nicole, a sophomore at MIT studying artificial intelligence & decision makin
 - **teaching**: i'm a TA for multivariable calculus, and for an algorithms class this january
 
 ### before this
-- **Euromonitor International**: spent the summer in Vilnius, Lithuania as a machine learning intern, training product classification models that are now in production
+- **Euromonitor International**: spent the summer in Vilnius, Lithuania as a machine learning intern, working on product classification models that are now in production
 - **MIT Sloan and MIT Political Science**: data science research assistant
 
 thanks for stopping by! say hi on [linkedin](https://www.linkedin.com/in/nicolemzheng), and take a look at some projects i've enjoyed along the way ↓
