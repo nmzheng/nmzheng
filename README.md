@@ -1,6 +1,6 @@
 ## hey welcome to my github!
 
-i'm nicole and i like coding, mahjong, matcha, and getting the little details right!
+i'm nicole, a student at MIT studying computer science and artificial intelligence. i like coding, mahjong, matcha, and getting the little details right!
 
 **what i'm working on**
 - **[Octopi](https://octopi.mit.edu)**: a course tracker made for MIT students that keeps all your assignments in one place
